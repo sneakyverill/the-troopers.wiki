@@ -21,6 +21,7 @@ Charges the most distant enemy, inflicting normal hit, then AOE fear all nearby 
 
 ***Melee, Knockdown, Heal, Sunder, Buffer, Stunnable***
 - **Melee**: ~800 *(vs. Tank)*
+- **Knockdown**: Stuns the target for 2 seconds
 - **Healing Touch**: Heals a horse
 - **Pierce Armor**: Reduce armor by 50% for 20 seconds
 - **Whip Frenzy**: Increase ally's attack speed by 60% for 30 seconds
