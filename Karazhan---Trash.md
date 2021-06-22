@@ -22,7 +22,9 @@ Reduce 20 str / 20 sta and buff self
 Charges the most distant enemy, inflicting normal hit, then AOE fear all nearby targets
 
 ### Spectral Stable Hand
-
+```diff
+- PRIORITY
+```
 <img alt="Spectral Stable Hand" height="200" src="https://wow.zamimg.com/uploads/screenshots/normal/44895-spectral-stable-hand.jpg">
 
 ***Melee, Knockdown, Heal, Sunder, Buffer, Stunnable***
@@ -34,7 +36,10 @@ Charges the most distant enemy, inflicting normal hit, then AOE fear all nearby 
 
 ## Post Attumen Trash (Repair vendor)
 
-### Spectral Apprentice
+### Spectral Apprentice 
+```diff
+- PRIORITY
+```
 
 <img alt="Spectral Apprentice" height="200" src="https://wow.zamimg.com/uploads/screenshots/normal/47161-spectral-apprentice.jpg">
 
