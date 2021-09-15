@@ -9,9 +9,9 @@
 ***Traits: Caster, Silence, High single random target***
 
 - ***Melee***: 1.4k on plate
-- ***Sonic Scream***: Arcane, Resistable, Random, Instant, High range. 
+- ***Sonic Scream***: Arcane, Resistable, Random, Instant, High range.   
 5-10s cast window. 5k dmg
-- ***Silence***: Nature, Resistable, Mana users.
+- ***Silence***: Nature, Resistable, Mana users.  
 10-30s cast window
 
 ### Tamer
@@ -32,7 +32,7 @@
 
 - ***Melee***: 1.1k-1.5k on plate
 - ***Charge***: 5s stun
-- ***Spore Burst***: Nature, explosion, Resistable, AoE damage.
+- ***Spore Burst***: Nature, explosion, Resistable, AoE damage.  
 1.5k initial, 700 tick every 3s for 12s
 
 #### Recommended strat
