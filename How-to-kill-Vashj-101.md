@@ -8,7 +8,7 @@
 
 ***Healers*** - Raid healers top people fast. Damage on raid isn't plenty overall but comes in big numbers.
 
-#### Phase keys
+##### Phase keys
 
 * Ranged spread due to static charge
 * Shaman in tank group use Grounding Totem on CD / when it is being destroyed
@@ -31,7 +31,7 @@ If there is time off between striders, nuke the elite.
 ***Healer*** - Be mindful to core elmental calls (Area 1,2,3,4) and be prepared to cover the dps 
 that will kill the elemental since it will poison DoT people.
 
-#### Phase keys
+##### Phase keys
 
 * Last core dunk to be done only if there is no strider alive.
 * Debuffs on Naga Elite (CoR/FF/HunterMark/Sunders) should be applied immediately on every respawn.
@@ -56,7 +56,7 @@ Use LAP or PvP trinket or both to escape entangle only if standing in poison pud
 ***Sporebats killsquad*** - Kill the 1st Sporebat at least and maybe the 2nd if they die fast, 
 this buys precious time with no poison puddles.
 
-#### Phase keys
+##### Phase keys
 
 * Plant land mines (Engineers) and Thornlings at the platform outer ring (where Striders are kited).
 * In the case of healer MC. Purge Vashj from any HoTs and Mortal Strike/Aim Shot her.
